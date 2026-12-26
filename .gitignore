@@ -1,0 +1,12 @@
+# Your recordings, drafts and finished videos stay on your computer.
+raw/*
+work/*
+output/*
+assets/*
+!**/.gitkeep
+
+.env
+.venv/
+node_modules/
+__pycache__/
+*.log

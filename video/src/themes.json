@@ -1,0 +1,9 @@
+{
+  "navy-cyan":   {"mode":"dark", "bg":"#0B1220","panel":"#152036","line":"#2C3B57","text":"#F5F8FC","muted":"#A3B3CB","accent":"#22D3EE","onAccent":"#06222A","good":"#4ADE80","bad":"#FB7185"},
+  "navy-amber":  {"mode":"dark", "bg":"#0B1220","panel":"#152036","line":"#2C3B57","text":"#F5F8FC","muted":"#A3B3CB","accent":"#FFB020","onAccent":"#2A1A00","good":"#4ADE80","bad":"#FB7185"},
+  "ink-lime":    {"mode":"dark", "bg":"#0E1110","panel":"#1A1F1D","line":"#343C38","text":"#F4F7F5","muted":"#A9B5AF","accent":"#B8F23C","onAccent":"#1B2600","good":"#5EEAD4","bad":"#FF8A7A"},
+  "bold-blue":   {"mode":"bright","bg":"#1B34E0","panel":"#1426AD","line":"#5B70F5","text":"#FFFFFF","muted":"#D3DAFF","accent":"#FFE14D","onAccent":"#1A1A00","good":"#7CF5B0","bad":"#FFC2CC"},
+  "signal-yellow":{"mode":"bright","bg":"#FFD438","panel":"#FFE88C","line":"#C79A00","text":"#15120A","muted":"#4F4416","accent":"#1D2FC4","onAccent":"#FFFFFF","good":"#0A5C33","bad":"#A3122B"},
+  "daylight":    {"mode":"bright","bg":"#F3F6FB","panel":"#FFFFFF","line":"#C5D0E0","text":"#0B1220","muted":"#4A5A74","accent":"#1D4ED8","onAccent":"#FFFFFF","good":"#0F7A3D","bad":"#BE123C"},
+  "exam-paper":  {"mode":"paper","bg":"#F6F7F3","panel":"#FFFFFF","line":"#D3DCE8","text":"#17233F","muted":"#4A5672","accent":"#C81E2C","onAccent":"#FFFFFF","good":"#0F6B3A","bad":"#C81E2C"}
+}

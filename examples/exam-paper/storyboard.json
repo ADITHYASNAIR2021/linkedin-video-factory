@@ -1,0 +1,170 @@
+{
+  "length": 45,
+  "theme": "exam-paper",
+  "scenes": [
+    {
+      "id": "s1",
+      "say": "Your LLM demo works. Production is a different exam.",
+      "visual": {
+        "type": "exam-hook",
+        "title": "Your LLM demo works.",
+        "red": {
+          "text": "Production is a different exam.",
+          "at": 0.1
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "say": "I spent a year and a half building LLM and RAG systems for medical AI. The demo was never the hard part.",
+      "visual": {
+        "type": "exam-form",
+        "fields": [
+          {
+            "label": "Candidate",
+            "text": "Your Name",
+            "at": 0.4
+          },
+          {
+            "label": "Time spent",
+            "text": "1.5 years",
+            "at": 1.2
+          },
+          {
+            "label": "Subject",
+            "text": "LLM + RAG, medical AI",
+            "cue": "building LLM"
+          }
+        ],
+        "note": {
+          "text": "The demo was never the hard part.",
+          "cue": "The demo"
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "say": "In a demo, you pick the question. In production, your users do.",
+      "visual": {
+        "type": "exam-choice",
+        "title": "Who picks the question?",
+        "rows": [
+          {
+            "label": "In a demo",
+            "options": [
+              "You",
+              "Your users"
+            ],
+            "pick": 0,
+            "cue": "you pick"
+          },
+          {
+            "label": "In production",
+            "options": [
+              "You",
+              "Your users"
+            ],
+            "pick": 1,
+            "cue": "your users"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "say": "Question one. How do you know the answer is right? Reading five good outputs is not a test. Run evals on every change.",
+      "visual": {
+        "type": "exam-answer",
+        "number": "1.",
+        "question": "How do you know the answer is right?",
+        "answer": {
+          "text": "Read five\ngood outputs.",
+          "cue": "answer is right"
+        },
+        "wrong": {
+          "text": "Not a test.",
+          "cue": "is not a test"
+        },
+        "fix": {
+          "text": "Run evals on every change",
+          "cue": "Run evals"
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "say": "Question two. What if the input is wrong, or hostile? Put guardrails on what goes in, and on what comes out.",
+      "visual": {
+        "type": "exam-gates",
+        "number": "2.",
+        "question": "What if the input is wrong, or hostile?",
+        "boxes": [
+          {
+            "text": "Input",
+            "cue": "input"
+          },
+          {
+            "text": "LLM",
+            "cue": "wrong"
+          },
+          {
+            "text": "Output",
+            "cue": "hostile"
+          }
+        ],
+        "gates": [
+          {
+            "text": "Guardrail",
+            "cue": "what goes in"
+          },
+          {
+            "text": "Guardrail",
+            "cue": "what comes out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "say": "Question three. What does one request cost? In my work, token costs came down by about 40%.",
+      "visual": {
+        "type": "exam-drop",
+        "number": "3.",
+        "question": "What does one request cost?",
+        "percent": 40,
+        "before": {
+          "text": "Before",
+          "cue": "one request"
+        },
+        "after": {
+          "text": "After",
+          "sub": "token cost, in my work",
+          "cue": "token costs"
+        }
+      }
+    },
+    {
+      "id": "s7",
+      "say": "Which of these three would your system fail today?",
+      "visual": {
+        "type": "exam-checklist",
+        "title": "Which would your system fail today?",
+        "items": [
+          {
+            "text": "Is the answer right?"
+          },
+          {
+            "text": "Is hostile input handled?"
+          },
+          {
+            "text": "What does it cost?"
+          }
+        ],
+        "score": {
+          "text": "your score?",
+          "at": 1.2
+        }
+      }
+    }
+  ]
+}
