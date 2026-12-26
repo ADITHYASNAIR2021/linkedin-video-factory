@@ -48,7 +48,7 @@ Then fill in two files:
 - **`config.json`:** your name and role, shown on every frame.
 - **`brand.md`:** the facts, tone and banned phrases every script must follow.
 
-## Try it in two minutes, without a voice model
+## Try it in a few minutes, without a voice model
 
 This makes the example with the voice built into Windows:
 
